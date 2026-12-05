@@ -1,0 +1,18 @@
+{
+  "name": "KasOrg - Buku Kas Organisasi",
+  "short_name": "KasOrg",
+  "description": "Aplikasi buku kas organisasi untuk mencatat uang dan status pembayaran anggota",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f766e",
+  "theme_color": "#0f766e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f766e'/><text y='.9em' x='50%' text-anchor='middle' font-size='60'>💰</text></svg>",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
